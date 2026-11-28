@@ -1,1 +1,60 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Anna Wieczorek</title>
+</head>
+<body>
+  <header>
+    <h1>Anna Wieczorek</h1>
+    <p>Uczennica zainteresowana tworzeniem stron internetowych</p>
+  </header>
 
+  <main>
+    <section>
+      <h2>O mnie</h2>
+      <p>
+        Jestem osobą ciekawą świata i chętnie uczę się nowych rzeczy.
+        Interesuję się technologią, grafiką komputerową i tworzeniem stron.
+      </p>
+    </section>
+
+    <section>
+      <h2>Kontakt</h2>
+      <address>
+        <p>E-mail: anna.wieczorek@example.com</p>
+        <p>Miejscowość: Kraków</p>
+      </address>
+    </section>
+
+    <section>
+      <h2>Wykształcenie</h2>
+      <article>
+        <h3>Liceum Ogólnokształcące nr 5</h3>
+        <p>2023–obecnie</p>
+        <p>Profil matematyczno-informatyczny</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Umiejętności</h2>
+      <ul>
+        <li>Podstawy HTML5</li>
+        <li>Podstawy CSS</li>
+        <li>Praca w zespole</li>
+        <li>Dobra organizacja pracy</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Zainteresowania</h2>
+      <p>Programowanie, fotografia, książki i podróże.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Przykładowe CV przygotowane do ćwiczeń.</p>
+  </footer>
+</body>
+</html>
