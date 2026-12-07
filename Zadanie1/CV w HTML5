@@ -23,7 +23,12 @@
     <section>
       <h2>Kontakt</h2>
       <address>
-        <p>E-mail: anna.wieczorek@example.com</p>
+        <p>
+          E-mail:
+          <a href="mailto:anna.wieczorek@example.com">
+            anna.wieczorek@example.com
+          </a>
+        </p>
         <p>Miejscowość: Kraków</p>
       </address>
     </section>
