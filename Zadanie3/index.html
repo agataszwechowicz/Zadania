@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div>
+        <p>Curriculum vitae</p>
+        <h1>Anna Wieczorek</h1>
+        <p>Uczennica zainteresowana tworzeniem stron internetowych</p>
+      </div>
+      <button id="theme-button" type="button">Włącz ciemny motyw</button>
+    </header>
+
+    <section class="card">
+      <h2>O mnie</h2>
+      <p>
+        Jestem osobą ciekawą świata i chętnie uczę się nowych rzeczy.
+        Interesuję się technologią, grafiką komputerową i tworzeniem stron.
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <h2>Kontakt</h2>
+        <button id="contact-button" type="button">Ukryj kontakt</button>
+      </div>
+      <div id="contact-details">
+        <p>E-mail: <a href="mailto:anna.wieczorek@example.com">anna.wieczorek@example.com</a></p>
+        <p>Miejscowość: Kraków</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Wykształcenie</h2>
+      <h3>Liceum Ogólnokształcące nr 5</h3>
+      <p>2023–obecnie · profil matematyczno-informatyczny</p>
+    </section>
+
+    <section class="card">
+      <h2>Umiejętności</h2>
+      <ul>
+        <li>Podstawy HTML5</li>
+        <li>Podstawy CSS</li>
+        <li>Praca w zespole</li>
+        <li>Dobra organizacja pracy</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Zainteresowania</h2>
+      <p>Programowanie, fotografia, książki i podróże.</p>
+    </section>
+
+    <p id="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
